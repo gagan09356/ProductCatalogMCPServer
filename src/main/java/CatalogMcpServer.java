@@ -13,7 +13,7 @@ import java.util.List;
 import java.util.Map;
 
 public class CatalogMcpServer {
-    private static final String BASE = System.getenv().getOrDefault("CATALOG_URL", "http://localhost:8080");
+    private static final String BASE = System.getenv().getOrDefault("CATALOG_URL", "http://localhost:8081");
     private static final HttpClient HTTP = HttpClient.newHttpClient();
     private static final JsonMapper JSON = new JsonMapper();
 
